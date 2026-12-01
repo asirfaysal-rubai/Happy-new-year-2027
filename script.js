@@ -11,6 +11,9 @@ const CONFIG={
 আমি জানি আমরা এখনো বন্ধুত্ব আর ভালোলাগার মাঝখানের পথে। তাড়া নেই। তুমি যে গতিতে ঠিক মনে করো, আমি সেই গতিতেই হাঁটতে রাজি।
 
 ২০২৭ যেন তোমাকে অনেক হাসি, শান্তি আর স্বপ্ন পূরণের আনন্দ দেয়। আর সেই পথে আমি যেন একটু হলেও থাকতে পারি।
+Specially made for you. I'm not a developer. 
+Someone was saying, a little wish  can make big grateful moment of life. 
+So, I shall try my best.
 
 ইতি,
 তোমার একজন শুভাকাঙ্ক্ষী ❤`,
